@@ -18,7 +18,6 @@
     "Other"
   ],
   "activationEvents": [
-    "onStartupFinished",
     "workspaceContains:.git"
   ],
   "main": "./dist/extension.js",
@@ -67,4 +66,3 @@
     "@vscode/test-electron": "^2.5.2"
   }
 }
-
